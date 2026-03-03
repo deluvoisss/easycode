@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExellentTime</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.5-dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <link rel="shortcut icon" href="./ФАВИКОНКА.svg" type="image/svg">
+</head>
+
+
+
+<body>
+    <script src="./bootstrap-5.3.5-dist/js/bootstrap.min.js" defer></script>
+    <section class="intro">
+
+        <div class="container">
+            <header>
+
+
+                <div class="logo">
+                    <img src="./assets/logo.png" alt="logo">
+                </div>
+
+                <div class="tittle">
+                    <p>Официальный представитель</p>
+                    <p class="brands">Reebok, Nike, Adidas</p>
+                </div>
+
+                <div class="contacts">
+                    <p>+74999228974</p>
+                    <a href="tel: +7 (499) 922-89-74" class="call">заказать звонок</a>
+                </div>
+
+            </header>
+
+            <div class="main-info">
+                <h1>Подбор КРОССОВОК</h1>
+                <h2>с учётом Ваших ПОТРЕБНОСТЕЙ</h2>
+                <div class="facilities">
+                    <figure>
+                        <img src="./assets/figs/app-08-hand-cart-64.svg" alt="">
+                        <figcaption>Время подбора:<br>10 минут</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="./assets/figs/messages-64.svg" alt="">
+                        <figcaption>Бесплатная<br>доставка</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="./assets/figs/019_timer_time_stopwatch_2-64.svg" alt="">
+                        <figcaption>Ответим <br>на все вопросы</figcaption>
+                    </figure>
+                </div>
+
+                <button onclick="consult.showModal()">ЗАКАЗАТЬ КОНСУЛЬТАЦИЮ</button>
+                <p>или <a href="">перейти в каталог</a></p>
+
+                <dialog id="consult">
+                    <h2 class="title-form">Просто заполните форму заявки</h2>
+                    <h3 class="subt">и мы перезвоним вам в течении 10 минут</h3>
+                    <form action="">
+                        <input type="text" name="text" id="text" placeholder="ваше имя" required
+                            autocomplete="additional-name">
+                        <input type="tel" name="tel" id="tel" placeholder="ваш телефон" required
+                            autocomplete="cc-number">
+                        <input type="email" name="email" id="email" placeholder="ваше email" required
+                            autocomplete="email">
+
+                        <input type="submit" value="закзать консультацию">
+                        <span class="close" onclick="consult.close()" tittle="close window">✘</span>
+                    </form>
+                </dialog>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="list2">
+        <h1>НАШИ ПРЕИМУЩЕСТВА</h1>
+        <div class="container">
+            <figure>
+                <img class="first" src="./assets/list2/cup.svg" alt="">
+                <figcaption>Делимся опытом <div>Наши сотрудники всегда готовы
+                        поделиться своим опытом,
+                        так как сами бегают полумарафоны,
+                        переплыли Босфор,
+                        готовятся к соревнованиям по триатлону!</div>
+                </figcaption>
+            </figure>
+            <figure>
+                <img class="second" src="./assets/list2/heart.svg" alt="">
+                <figcaption>Заботимся о здоровье <div>Мы работаем для того,
+                        чтобы Ваши занятия спортом шли на
+                        пользу Вашему здоровью и были в
+                        радость Вам и Вашим близким!</div>
+                </figcaption>
+            </figure>
+            <figure>
+                <img class="third" src="./assets/list2/shoe.svg" alt="">
+                <figcaption>Учим бегать <div>Помогаем с обучением
+                        правильной технике бега!
+                        Дружим с крупнейшей школой бега в
+                        России - <a
+                            href="https://avatars.mds.yandex.net/i?id=e885c476a367e8da7400c056a3ed9138d0eebbd56aeb9485-12920410-images-thumbs&n=13"
+                            target="_blank">I LOVE RUNNING.</a></div>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+
+    <section class="list3">
+        <div class="container">
+
+            <h2>Получите бесплатную консультацию <br> по подбору </h2>
+            <h3>Просто заполните форму заявки <br> и мы перезвоним вам в течении 10 минут</h3>
+
+
+            <form action="">
+                <input type="text" name="text" id="text" placeholder="ваше имя" required autocomplete="additional-name">
+                <input type="tel" name="tel" id="tel" placeholder="ваш телефон" required autocomplete="cc-number">
+                <input type="email" name="email" id="email" placeholder="ваше email" required autocomplete="email">
+                <button onclick="thanks.showModal()">ЗАКАЗАТЬ КОНСУЛЬТАЦИЮ</button>
+
+
+
+            </form>
+
+            <dialog id="thanks">
+                <h2 class="title-form">Спасибо за вашу заявку!</h2>
+                <h3 class="subt">Наш менеджер свяжется с вами в ближайшее время!</h3>
+                <span class="close" onclick="thanks.close()" tittle="close window">✘</span>
+            </dialog>
+
+
+
+        </div>
+
+    </section>
+
+    <section class="list4">
+
+        <div class="wrapper">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./assets/list4/Слайд №1.png" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./assets/list4/Слайд №2.png" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./assets/list4/Слайд №3.png" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+
+            </div>
+        </div>
+
+
+
+
+    </section>
+
+    <section class="list5">
+        <div class="container">
+
+            <h2>каталог кроссовок</h2>
+
+
+            <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill"
+                        data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home"
+                        aria-selected="true"><span>для фитнеса</span></button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill"
+                        data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile"
+                        aria-selected="false"><span>для бега</span></button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                        data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact"
+                        aria-selected="false"><span>для триатлона</span></button>
+                </li>
+
+            </ul>
+            <div class="tab-content" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab"
+                    tabindex="0">
+                    <div class="card-wrapper">
+                        <div class="product-card">
+
+                            <div class="front-side">
+                                <img src="assets/photo.svg" alt="">
+                                <h2>Модель Polar FT1</h2>
+                                <h3>Для первых шагов в тренировках, основанных на сердечном ритме</h3>
+                                <span onclick="frontSideFlip(event)">подробнее</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+
+
+
+                            </div>
+
+
+                            <div class="back-side">
+                                <ul>
+                                    <li>обеспечивают хорошую амортизацию и поддержку для стопы</li>
+                                    <li>улучшают производительность бегуна за счет оптимальной поддержки и амортизации.
+                                    </li>
+                                    <li>обеспечивают комфорт и защиту стопы во время бега, что способствует улучшению
+                                        общего опыта тренировок.</li>
+                                    <li>обеспечивают хорошее сцепление с поверхностью и улучшенную устойчивость во время
+                                        бега.</li>
+                                </ul>
+                                <span class="back" onclick="backSideFlip(event)">назад</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                        <div class="product-card">
+
+                            <div class="front-side">
+                                <img src="assets/photo.svg" alt="">
+                                <h2>Модель Polar FT1</h2>
+                                <h3>Для первых шагов в тренировках, основанных на сердечном ритме</h3>
+                                <span onclick="frontSideFlip(event)">подробнее</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+
+
+
+                            </div>
+
+
+                            <div class="back-side">
+                                <ul>
+                                    <li>обеспечивают хорошую амортизацию и поддержку для стопы</li>
+                                    <li>улучшают производительность бегуна за счет оптимальной поддержки и амортизации.
+                                    </li>
+                                    <li>обеспечивают комфорт и защиту стопы во время бега, что способствует улучшению
+                                        общего опыта тренировок.</li>
+                                    <li>обеспечивают хорошее сцепление с поверхностью и улучшенную устойчивость во время
+                                        бега.</li>
+                                </ul>
+                                <span class="back" onclick="backSideFlip(event)">назад</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                        <div class="product-card">
+
+                            <div class="front-side">
+                                <img src="assets/photo.svg" alt="">
+                                <h2>Модель Polar FT1</h2>
+                                <h3>Для первых шагов в тренировках, основанных на сердечном ритме</h3>
+                                <span onclick="frontSideFlip(event)">подробнее</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+
+
+
+                            </div>
+
+
+                            <div class="back-side">
+                                <ul>
+                                    <li>обеспечивают хорошую амортизацию и поддержку для стопы</li>
+                                    <li>улучшают производительность бегуна за счет оптимальной поддержки и амортизации.
+                                    </li>
+                                    <li>обеспечивают комфорт и защиту стопы во время бега, что способствует улучшению
+                                        общего опыта тренировок.</li>
+                                    <li>обеспечивают хорошее сцепление с поверхностью и улучшенную устойчивость во время
+                                        бега.</li>
+                                </ul>
+                                <span class="back" onclick="backSideFlip(event)">назад</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab"
+                    tabindex="0">
+                    <div class="card-wrapper">
+                        <div class="product-card">
+
+                            <div class="front-side">
+                                <img src="assets/boots.svg" alt="">
+                                <h2>Модель Suunto M2</h2>
+                                <h3>Для первых шагов в тренировках, основанных на сердечном ритме</h3>
+                                <span onclick="frontSideFlip(event)">подробнее</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            6 690 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            6 641 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+
+
+
+                            </div>
+
+
+                            <div class="back-side">
+                                <ul>
+                                    <li>обеспечивают хорошую амортизацию и поддержку для стопы</li>
+                                    <li>улучшают производительность бегуна за счет оптимальной поддержки и амортизации.
+                                    </li>
+                                    <li>обеспечивают комфорт и защиту стопы во время бега, что способствует улучшению
+                                        общего опыта тренировок.</li>
+                                    <li>обеспечивают хорошее сцепление с поверхностью и улучшенную устойчивость во время
+                                        бега.</li>
+                                </ul>
+                                <span class="back" onclick="backSideFlip(event)">назад</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                        <div class="product-card">
+
+                            <div class="front-side">
+                                <img src="assets/boots.svg" alt="">
+                                <h2>Модель Suunto M2</h2>
+                                <h3>Для первых шагов в тренировках, основанных на сердечном ритме</h3>
+                                <span onclick="frontSideFlip(event)">подробнее</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            6 690 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            6 641 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+
+
+
+                            </div>
+
+
+                            <div class="back-side">
+                                <ul>
+                                    <li>обеспечивают хорошую амортизацию и поддержку для стопы</li>
+                                    <li>улучшают производительность бегуна за счет оптимальной поддержки и амортизации.
+                                    </li>
+                                    <li>обеспечивают комфорт и защиту стопы во время бега, что способствует улучшению
+                                        общего опыта тренировок.</li>
+                                    <li>обеспечивают хорошее сцепление с поверхностью и улучшенную устойчивость во время
+                                        бега.</li>
+                                </ul>
+                                <span class="back" onclick="backSideFlip(event)">назад</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+                            </div>
+
+
+                        </div>
+
+
+                        <div class="product-card">
+
+                            <div class="front-side">
+                                <img src="assets/boots.svg" alt="">
+                                <h2>Модель Suunto M2</h2>
+                                <h3>Для первых шагов в тренировках, основанных на сердечном ритме</h3>
+                                <span onclick="frontSideFlip(event)">подробнее</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            6 690 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            6 641 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+
+
+
+                            </div>
+
+
+                            <div class="back-side">
+                                <ul>
+                                    <li>обеспечивают хорошую амортизацию и поддержку для стопы</li>
+                                    <li>улучшают производительность бегуна за счет оптимальной поддержки и амортизации.
+                                    </li>
+                                    <li>обеспечивают комфорт и защиту стопы во время бега, что способствует улучшению
+                                        общего опыта тренировок.</li>
+                                    <li>обеспечивают хорошее сцепление с поверхностью и улучшенную устойчивость во время
+                                        бега.</li>
+                                </ul>
+                                <span class="back" onclick="backSideFlip(event)">назад</span>
+                                <hr>
+                                <div class=" wrapper">
+
+                                    <div class="prices">
+                                        <div class="old-price">
+                                            4 750 руб.
+                                        </div>
+
+                                        <div class="price">
+                                            4 500 руб.
+                                        </div>
+                                    </div>
+
+                                    <input type="submit" value="купить" onclick="order.showModal()">
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab"
+                        tabindex="0">
+                        <h3>content3</h3>
+                    </div>
+
+                </div>
+            </div>
+
+            <dialog id="order">
+                <h2 class="tittle-form">ваш заказ</h2>
+                <h3 class="" subtitle-form>модель Polar FT1</h3>
+                <form action="">
+                    <input type="text" name="text" id="user-name" placeholder="ваше имя" required>
+
+                    <input type="tel" name="user-tel" id="user-tel" placeholder="ваш телефон" required>
+
+                    <input type="email" name="email" id="user-email" placeholder="ваше email" required>
+
+
+                    <input type="submit" value="купить">
+                </form>
+
+                <span class="close" onclick="order.close()" tittle="Close window">⨲</span>
+            </dialog>
+    </section>
+
+
+    <section class="list6">
+        <h1>Отзывы клиентов</h1>
+        <div class="wrapper">
+
+            <div class="card">
+                <img class="anim" src="./assets/list6/photo_1.svg" alt="">
+                <div class="textt">
+                    <h2>Ирина Иванченко </h2>
+                    <h3>2 полумарафона</h3>
+                    <p>Не знала, что себе купить - обратилась к ребятам из ExellentTime- подобрали спортивную модель
+                        кроссовок, который подошёл именно под мои цели и финансовые возможности.Эти кроссовки просто
+                        невероятны! Они так удобны и легки, что бегать в них - одно удовольствие. Особенно понравилась
+                        амортизация, она смягчает удары при беге по твердым поверхностям
+                        <br> Спасибо, ExellentTime!
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="anim" src="./assets/list6/photo_2.svg" alt="">
+                <div class="textt">
+                    <h2>Иван Сёмочкин</h2>
+                    <h3>1 полумарафон</h3>
+                    <p>Я купил эти кроссовки для занятий в зале, и они просто идеально подходят для тренировок.
+                        Поддержка и устойчивость стопы во время подъемов и прыжков - просто на высшем уровне
+                        <br><br> С ними подготовился к своему первому полумарафону! Спасибо!!!
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="anim" src="./assets/list6/photo_3.svg" alt="">
+                <div class="textt">
+                    <h2>Юлия Дашкина</h2>
+                    <h3>2 полумарафона</h3>
+                    <p>Отличные кроссовки для длительных пробежек! Легкие, дышащие материалы делают их идеальным выбором
+                        для моих ежедневных тренировок. Ноги не устают, и я чувствую себя комфортно во время бега.
+                        <br><br> Позвонила, ребята поинтересовались моими целями и подобрали очень интересный вариант со
+                        скидкой! Теперь бегаю и наслаждаюсь бегом! Пробежала уже 2 полумарафона и несколько более
+                        коротких забегов и не намерена останавливаться!
+                        <br> Спасибо!!!
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+  <footer class="list7">
+<iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A8add85fe3ee199b3ac816fd060623f1838dabc04898650a82ec09df696afb1fd&amp;source=constructor" width="100%" height="100%" frameborder="0"></iframe>
+  
+<div class="info-card">
+    <p class="address">
+        Москва, Мясницкий проезд, д.3с1
+    </p>
+
+    <p class="tel">
+        8 (499) 922-89-74
+    </p>
+
+
+    <div class="social-media">
+        <img src="./assets/list6/facebook.svg.png" alt="facebook">
+        <img src="./assets/list6/instagram.svg.png" alt="instagram">
+        <img src="./assets/list6/pintrest.svg.png" alt="pinterest">
+    
+    
+    
+    </div>
+
+    <span class="closeDialog" onclick="this.parentElement.style.display='none' ">
+    
+        🞫
+    </span>
+</div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+
+
+
+
+
+</html>
